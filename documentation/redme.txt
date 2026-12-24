@@ -1,0 +1,40 @@
+# Project Documentation
+
+## Objective
+
+The main objective of this project is to create a relational database for an E-Commerce Management System using MySQL. It helps manage customer details, product information, orders, and payments in an organized way.
+
+## Tables and Relationships
+
+The database contains six main tables:
+
+1. Customers: Stores customer information. One customer can place multiple orders.
+2. Categories: Stores product categories. Each category can contain multiple products.
+3. Products: Stores product names, prices, available stock, and category details.
+4. Orders: Stores order details and information about the customer who placed the order.
+5. Order Items: Stores the products included in each order and their quantities.
+6. Payments: Stores payment details, including the amount, date, payment method, and payment status.
+
+These tables are connected using primary keys and foreign keys. The Order Items table connects the Orders and Products tables, making it possible to store multiple products in a single order.
+
+## SQL Concepts Used
+
+This project covers basic MySQL concepts such as creating databases and tables, inserting, updating, deleting, and retrieving records. It also uses primary keys, foreign keys, unique constraints, NOT NULL constraints, filtering, and sorting.
+
+Other SQL concepts include aggregate functions such as COUNT, SUM, AVG, MIN, and MAX, along with GROUP BY, HAVING, INNER JOIN, LEFT JOIN, subqueries, and indexes. Transactions are also demonstrated using COMMIT and ROLLBACK.
+
+## Business Reports
+
+The project includes several SQL queries to generate useful business reports. These reports show customer order history, product-wise sales, total revenue, category-wise sales, top-selling products, customers who have not placed any orders, and orders with their payment details.
+
+Total revenue is calculated using only successful payments. Product-wise and category-wise sales reports do not include cancelled orders.
+
+## Sample Data Findings
+
+Sample records have been added to all the tables to demonstrate how the database works. The database contains six customers, five categories, ten products, eight initial orders, fourteen order items, and seven payment records.
+
+One customer has not placed any orders. Based on the supplied sample data, the total amount received from successful payments is 12,087.00.
+
+## Conclusion
+
+This project provides a basic understanding of how an E-Commerce Management System can be managed using MySQL. It demonstrates how to create related tables, store information, perform different SQL operations, and generate useful business reports from the stored data.
